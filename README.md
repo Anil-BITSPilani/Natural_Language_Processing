@@ -17,7 +17,7 @@ A comprehensive collection of hands-on Natural Language Processing (NLP) impleme
 | :--- | :--- | :--- |
 | **Week 1** | **Text Normalization** | • [W1 - Alternate Ways for Removing Stopwords.ipynb](./W1%20-%20Alternate%20Ways%20for%20Removing%20Stopwords.ipynb)<br>• [W1 - Alternate Ways to Implement Stemming & Lemmatization.ipynb](./W1%20-%20Alternate%20Ways%20to%20Implement%20Stemming%20%26%20Lemmatization.ipynb) |
 | **Week 2** | **Text Preprocessing Pipelines** | • [W2 - Alternate Ways for Removing Stopwords.ipynb](./W2%20-%20Alternate%20Ways%20for%20Removing%20Stopwords.ipynb)<br>• [W2 - Complete text preprocessing.ipynb](./W2%20-%20Complete%20text%20preprocessing.ipynb) |
-| **Week 3** | **Syntactic Analysis** | • [W3 - POS tagging and Chunk Parsing with NLTK SPACY.ipynb](./W3%20-%20POS%20tagging%20and%20Chunk%20Parsing%20with%20NLTK%20SPACY.ipynb) |
+| **Week 3** | **Syntactic Analysis** | • [W3 - POS tagging and Chunk Parsing with NLTK SPACY and FLAIR.ipynb](./W3%20-%20POS%20tagging%20and%20Chunk%20Parsing%20with%20NLTK%20SPACY%20and%20FLAIR.ipynb) |
 | **Week 4** | **Exploratory NLP** | • [W4 - Corpus Analysis.ipynb](./W4%20-%20Corpus%20Analysis.ipynb) |
 | **Week 5** | **Statistical Language Models** | • [W5 - NGram.ipynb](./W5%20-%20NGram.ipynb) |
 | **Week 6** | **Dense Word Embeddings** | • [W6 - Glove - Implementing sematic search engine.ipynb](./W6%20-%20Glove%20-%20Implementing%20sematic%20search%20engine.ipynb) |
@@ -49,8 +49,8 @@ Evaluates five distinct NLP pipelines on the **exact same stratified 20% hold-ou
 
 ## 🛠️ Tech Stack & Dependencies
 
-* **Core Libraries:** `Python 3.10+`, `numpy`, `pandas`, `matplotlib`
-* **Classical NLP:** `nltk`, `spacy`, `scikit-learn`, `gensim`
+* **Core Libraries:** `Python 3.10+`, `numpy`, `pandas`, `matplotlib`, `seaborn`
+* **Classical NLP:** `nltk`, `spacy`, `flair`, `scikit-learn`, `gensim`
 * **Deep Learning & Transformers:** `torch`, `transformers`, `bertopic`
 
 ---
@@ -63,9 +63,9 @@ Evaluates five distinct NLP pipelines on the **exact same stratified 20% hold-ou
    cd Natural_Language_Processing
    ```
 
-2. **Install core dependencies**
+2. **Install dependencies**
    ```bash
-   pip install nltk spacy scikit-learn torch transformers bertopic matplotlib pandas numpy openpyxl
+   pip install -r requirements.txt
    ```
 
 3. **Launch Jupyter / VS Code**
