@@ -1,0 +1,27 @@
+# Core Data Science & Visualization
+numpy
+pandas
+matplotlib
+seaborn
+openpyxl
+
+# Classical NLP & Machine Learning
+nltk
+spacy
+scikit-learn
+gensim
+
+# Deep Learning & Transformers
+torch
+transformers
+datasets
+accelerate
+
+# Topic Modeling
+bertopic
+umap-learn
+hdbscan
+
+# Jupyter Environment
+jupyter
+ipykernel
